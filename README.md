@@ -35,14 +35,14 @@ sudo dnf install git fontconfig
 1. **Download the script**
 
 ```bash
-curl -O https://raw.githubusercontent.com/loadedk/nerd-font-fedora-script/main/nerd-font-installer.sh
-chmod +x nerd-font-installer.sh
+curl -O https://raw.githubusercontent.com/loadedk/nerd-font-fedora-script/main/install-nerd-fonts.sh
+chmod +x install-nerd-fonts.sh
 ```
 
 2. **Run the script**
 
 ```bash
-./nerd-font-installer.sh
+./install-nerd-fonts.sh
 ```
 
 This will:
